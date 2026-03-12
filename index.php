@@ -7,11 +7,13 @@
 </head>
 <body>
     <strong>
-        <?
-for($a=1;$a<=10;$a++){
-    echo $a."<br>";
-}
-?>
+    <?
+        $yig=0;
+        for($i=1;$i<=100;$i++){
+            $yig+=$i;
+        }
+        echo $yig;
+    ?>
     </strong>
 </body>
 </html>
