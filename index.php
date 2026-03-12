@@ -7,11 +7,12 @@
 </head>
 <body>
     <strong>
-    <?
-        for($i=1;$i<=10;$i++){
-            echo $i*7 . "<br>";
-        }
-    ?>
+<?
+$a="salom";
+if($a==="salom"){
+    echo "salom";
+}
+?>
     </strong>
 </body>
 </html>
