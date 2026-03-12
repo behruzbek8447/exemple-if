@@ -8,11 +8,9 @@
 <body>
     <strong>
     <?
-        $yig=0;
-        for($i=1;$i<=100;$i++){
-            $yig+=$i;
+        for($i=1;$i<=10;$i++){
+            echo $i*7 . "<br>";
         }
-        echo $yig;
     ?>
     </strong>
 </body>
