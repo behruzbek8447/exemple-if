@@ -8,9 +8,15 @@
 <body>
     <strong>
 <?
-$a="salom";
-if($a==="salom"){
-    echo "salom";
+$a="qizil";
+if($a==="qizil"){
+    echo "qizil";
+}
+elseif($a==="sariq"){
+    echo "sariq";
+}
+else{
+    echo "yashil";
 }
 ?>
     </strong>
