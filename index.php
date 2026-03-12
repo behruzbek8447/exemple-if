@@ -8,17 +8,17 @@
 <body>
     <strong>
 <?
-$a="qizil";
-if($a==="qizil"){
-    echo "qizil";
-}
-elseif($a==="sariq"){
-    echo "sariq";
-}
-else{
-    echo "yashil";
+$ball = 75;
+
+if ($ball >= 90) {
+    echo "A";
+} elseif ($ball >= 70) {
+    echo "B";
+} else {
+    echo "C";
 }
 ?>
+
     </strong>
 </body>
 </html>
